@@ -11,6 +11,6 @@ cardName: string - The card name you want to check.
 Promise<boolean> - true: the card name exists, false: the card name does not exist
 
 ### Expected Error Source
-- `this.pool.getConnection()`
-- `con.query("select * from cards where card_name = ?",[cardName]);`
+- `this.connection` is undefined
+- `this.connection.query("select * from cards where card_name = ?",[cardName]);`
 
